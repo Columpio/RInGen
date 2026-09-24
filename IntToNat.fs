@@ -45,7 +45,8 @@ type IntToNat () =
     let minus_decl =
         [
             clARule [] (minus_app Z yid Z)
-            clARule [minus_app xid yid rid] (minus_app (S xid) yid (S rid))
+            clARule [] (minus_app (S xid) Z (S xid))
+            clARule [minus_app xid yid rid] (minus_app (S xid) (S yid) rid)
         ]
     let le_decl =
         [
